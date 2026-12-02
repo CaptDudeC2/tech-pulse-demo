@@ -33,22 +33,22 @@ MEDIA_GOAL = 0.80      # 80% MPVI / video
 
 # Both tabs share the same dark tech scheme (sampled from the workbook's
 # Efficiency tab, with the pink headers swapped for dark steel).
-EFF_STYLE = {"title_bg": "#0f162a", "title_fg": "#00f4ff",
-             "head_bg": "#1b2a3a", "head_fg": "#00f4ff",
-             "total_bg": "#1b2a3a", "total_fg": "#00f4ff"}
+EFF_STYLE = {"title_bg": "#17171A", "title_fg": "#C9CDD4",
+             "head_bg": "#1E1E21", "head_fg": "#C9CDD4",
+             "total_bg": "#26262A", "total_fg": "#F26B3A"}
 MEDIA_STYLE = dict(EFF_STYLE)
 
 TABLE_CSS = """
 <style>
-.tp-wrap{border:1px solid #223038;border-radius:12px;overflow:hidden;
-  margin:0 0 1.6rem 0;box-shadow:0 0 22px rgba(0,244,255,.07)}
+.tp-wrap{border:1px solid #2E2E33;border-radius:12px;overflow:hidden;
+  margin:0 0 1.6rem 0;box-shadow:0 0 22px rgba(201,205,212,.08)}
 table.tp{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
 table.tp td.tp-title{font-weight:800;letter-spacing:.14em;text-transform:uppercase;
   font-size:.82rem;padding:.7rem .9rem}
 table.tp th{font-weight:700;letter-spacing:.09em;text-transform:uppercase;
   font-size:.74rem;padding:.6rem .9rem;text-align:left}
-table.tp tbody td{background:#0c0c0c;color:#ededed;padding:.55rem .9rem;
-  border-top:1px solid #1b1b1b;font-size:.92rem}
+table.tp tbody td{background:#101012;color:#EFE7D6;padding:.55rem .9rem;
+  border-top:1px solid #232327;font-size:.92rem}
 table.tp td.num{text-align:right;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
 table.tp tr.tp-total td{font-weight:800;border-top:1px solid #2c2c2c}
 .tp-ok{color:#2fe07c;font-weight:700}
